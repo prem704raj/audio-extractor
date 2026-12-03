@@ -1,0 +1,6 @@
+{
+  "name": "Extract Audio",
+  "description": "ExtractAudio is the ultimate offline Video to MP3 converter. Fast, pristine MP4/M4A/MKV high-volume file audio extractor with batch downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,96 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glowing curved arrow connecting Filmstrip to Sound Circle -->
+    <path
+        android:strokeColor="#1BE4E4"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 36,38 Q 50,18 68,40" />
+
+    <!-- Arrow head pointing to sound circle -->
+    <path
+        android:fillColor="#1BE4E4"
+        android:pathData="M 59,35 L 70,42 L 67,31 Z" />
+
+    <!-- Left Tilted Filmstrip Card Outer Border & Backing -->
+    <path
+        android:strokeColor="#7F5AEF"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="#1F153F"
+        android:pathData="M 23,40 L 49,44 L 49,72 L 23,68 Z" />
+
+    <!-- Small Perforations inside film strip (top) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M 26,42 A 1.2,1.2 0 1,1 26,41.9 Z M 34,43 A 1.2,1.2 0 1,1 34,42.9 Z M 42,44 A 1.2,1.2 0 1,1 42,43.9 Z" />
+
+    <!-- Small Perforations inside film strip (bottom) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M 26,66 A 1.2,1.2 0 1,1 26,65.9 Z M 34,67 A 1.2,1.2 0 1,1 34,66.9 Z M 42,68 A 1.2,1.2 0 1,1 42,67.9 Z" />
+
+    <!-- Play icon (white triangle) centered inside Left Filmstrip -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 32,50 L 42,56 L 32,62 Z" />
+
+    <!-- Right Sound Circle with beautiful linear gradient -->
+    <path
+        android:pathData="M 72,43 A 15,15 0 1,1 72,73 A 15,15 0 1,1 72,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="57"
+                android:startY="43"
+                android:endX="87"
+                android:endY="73">
+                <item android:color="#2B3DFB" android:offset="0.0" />
+                <item android:color="#E22BFB" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soundwave equalizer bars inside/overlaying the Sound Circle -->
+    <!-- Left wave bars inside circle -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.5"
+        android:pathData="M 61,54 L 61,62" />
+
+    <!-- Right wave bars inside circle -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.5"
+        android:pathData="M 83,52 L 83,60" />
+
+    <!-- Elegant high-fidelity double music note inside Sound Circle -->
+    <!-- Note beam -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 68,50 L 78,47 L 78,51 L 68,54 Z" />
+
+    <!-- Note Stem 1 & Left head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 66,51.5 L 68,51 L 68,62 C 68,63.5 66.5,64.5 64.5,64.5 C 62.5,64.5 61,63.5 61,62 C 61,60.5 62.5,59.5 64.5,59.5 C 65.5,59.5 66.5,60 67,60.5 L 67,51.5 Z" />
+
+    <!-- Note Stem 2 & Right head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 76,48.5 L 78,48 L 78,59 C 78,60.5 76.5,61.5 74.5,61.5 C 72.5,61.5 71,60.5 71,59 C 71,57.5 72.5,56.5 74.5,56.5 C 75.5,56.5 76.5,57 77,57.5 L 77,48.5 Z" />
+
+</vector>
